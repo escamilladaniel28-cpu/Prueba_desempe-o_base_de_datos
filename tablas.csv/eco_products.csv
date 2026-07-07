@@ -1,0 +1,11 @@
+product_id,product_name,category_id,unit_price
+1,Apple Gala,1,2.5
+2,Banana,1,1.2
+3,Whole Milk,2,3.8
+4,Chicken Breast,3,6.5
+5,Rice 1kg,4,2
+6,Olive Oil,5,8.9
+7,Eggs x12,2,4.2
+8,Tomato,6,1.8
+9,Lettuce,6,1.1
+10,Pasta,4,2.3
